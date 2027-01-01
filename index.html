@@ -3,46 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>linjingchen48-max | 个人主页 · Home</title>
+  <meta name="description" content="个人开源项目集 · Study tools, classroom software and developer tools">
+  <title>linjingchen48-max · 公开项目 / Projects</title>
   <style>
-    body {
-      max-width: 44rem;
-      margin: 3rem auto;
-      padding: 0 1.25rem;
-      font-family: system-ui, sans-serif;
-      line-height: 1.6;
-    }
-
-    li + li {
-      margin-top: 0.85rem;
-    }
+    :root {color-scheme:light; --ink:#173938; --muted:#415d59; --paper:#f7f6f0; --accent:#076954; --line:#c6d0c6}
+    * {box-sizing:border-box}
+    body {background:var(--paper);color:var(--ink);margin:0;font:16px/1.65 system-ui,sans-serif}
+    main,header,footer {max-width:68rem;margin:auto;padding:0 5vw}
+    header,footer {display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-block:28px}
+    header {font-weight:650}
+    a {color:var(--accent);text-underline-offset:5px}
+    a:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+    h1 {font-size:clamp(2rem,6vw,4.6rem);line-height:1.15;margin:clamp(2rem,8vw,6rem) 0 1rem;letter-spacing:-.04em}
+    h1 span {display:inline-block;color:var(--accent);font:italic 1em Georgia,serif}
+    p {margin:0;color:var(--muted)}
+    p[lang] {font-size:.94rem;margin-top:.45em}
+    ol {list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 4%;margin:3rem 0 0}
+    li {border-top:1px solid var(--line)}
+    .project {display:flex;gap:1.25rem;padding:2rem 0;color:inherit;text-decoration:none}
+    .num,.tag {font:500 .85rem/1.8 monospace;color:var(--accent);letter-spacing:.06em}
+    h2 {margin:.3rem 0 .6rem;font-size:1.45rem}
+    h2 span {color:var(--accent);font-size:.85em}
+    .project:hover h2 {text-decoration:underline;text-underline-offset:6px}
+    footer {font-size:.9rem}
+    @media(max-width:700px){ol{grid-template-columns:1fr}.project{padding:1.4rem 0}}
+    @media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#eff7f0;--paper:#132523;--muted:#c1d4cc;--accent:#8ce3c0;--line:#49615c}}
   </style>
 </head>
 <body>
+  <header><span>@linjingchen48-max</span><a href="https://github.com/linjingchen48-max">GitHub ↗</a></header>
   <main>
-    <h1>linjingchen48-max</h1>
-    <p>欢迎来到我的个人主页。 <span lang="en">Welcome to my personal site.</span></p>
-
-    <h2>公开项目 <span lang="en">Public projects</span></h2>
-    <ul>
-      <li>
-        <a href="https://github.com/linjingchen48-max/class-attendance-system" lang="en">class-attendance-system</a><br>
-        班级考勤管理与数据看板。 <span lang="en">Class attendance management and dashboard.</span>
-      </li>
-      <li>
-        <a href="https://github.com/linjingchen48-max/daily_stock_analysis" lang="en">daily_stock_analysis</a><br>
-        大语言模型驱动的多市场股票分析。 <span lang="en">LLM-powered stock analysis across markets.</span>
-      </li>
-      <li>
-        <a href="https://github.com/linjingchen48-max/oss-factory-skill" lang="en">oss-factory-skill</a><br>
-        帮助开发者选用和集成开源组件的 AI 技能。 <span lang="en">An AI skill for selecting and integrating open-source components.</span>
-      </li>
-      <li><a href="https://github.com/linjingchen48-max/starry-study-room" lang="en">starry-study-room</a></li>
-      <li>
-        <a href="https://github.com/linjingchen48-max/linjingchen48-max.github.io" lang="en">linjingchen48-max.github.io</a><br>
-        本站源码。 <span lang="en">Source code for this site.</span>
-      </li>
-    </ul>
+    <h1>公开项目 <span lang="en">Projects</span></h1>
+    <p>学习与教学工具、开发者技能和开源实践。</p>
+    <p lang="en">Tools for learning, teaching and building software.</p>
+    <ol>
+      <li><a class="project" href="https://github.com/linjingchen48-max/starry-study-room">
+        <span class="num">01</span>
+        <div><span class="tag" lang="en">PWA</span>
+          <h2>星辰御书房 <span aria-hidden="true">↗</span></h2>
+          <p>每日计划、专注计时与复盘。数据保存在浏览器本地。</p><p lang="en">Daily planning, focus sessions and reflection, stored in your browser.</p>
+        </div>
+      </a></li>
+      <li><a class="project" href="https://github.com/linjingchen48-max/class-attendance-system">
+        <span class="num">02</span>
+        <div><span class="tag" lang="en">Python · Flask</span>
+          <h2>班级考勤 <span aria-hidden="true">↗</span></h2>
+          <p>从学生名册、批量点名到出勤统计和 Excel 导出。</p><p lang="en">Class rosters, roll calls, attendance reports and Excel exports.</p>
+        </div>
+      </a></li>
+      <li><a class="project" href="https://github.com/linjingchen48-max/oss-factory-skill">
+        <span class="num">03</span>
+        <div><span class="tag" lang="en">Agent skill</span>
+          <h2>开源组件选型 <span aria-hidden="true">↗</span></h2>
+          <p>在开发前检查已有工具、许可证、安装兼容性和验证记录。</p><p lang="en">Check existing tools, licensing and installation compatibility before building.</p>
+        </div>
+      </a></li>
+      <li><a class="project" href="https://github.com/linjingchen48-max/daily_stock_analysis">
+        <span class="num">04</span>
+        <div><span class="tag" lang="en">Fork · Python</span>
+          <h2>股票分析工具 <span aria-hidden="true">↗</span></h2>
+          <p>基于 ZhuLinsen 的开源项目，汇集多市场行情与分析报告。</p><p lang="en">A fork of ZhuLinsen’s market research and reporting project.</p>
+        </div>
+      </a></li>
+    </ol>
   </main>
+  <footer><a href="https://github.com/linjingchen48-max/linjingchen48-max.github.io">本站源码 · Source</a>
+    <a href="https://github.com/ZhuLinsen/daily_stock_analysis">股票项目上游 · Upstream</a></footer>
 </body>
 </html>
